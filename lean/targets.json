@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-192638-92BF-ErdosLargePrimeFactorBlockLengthHasLogPowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4dd1d138ac0bcd8d04ab7ed2d96b577b06f513e94a76c127faf5af6f81cc0f8d",
+      "source": {
+        "revision": "641242f56fecbeb9922978f03a32a0055206daed",
+        "path": "README.md",
+        "sha256": "899e98c73ce80c563d7c907921c436f898660ec4b9a20d7c7e2f7bb0b2bb78ca",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 271 (PDF p. 1), the definition of the minimum block length above equation (1) and the logarithmic-power conjecture in the paragraph immediately below equation (1).",
+        "prior_credit": "Erdős posed the conjecture after recording the Sylvester–Schur bound, his own improvement and a stronger bound of Jutila, Ramachandra and Shorey."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $f(k)$ be the minimum block length defined below. Erdős conjectured that there exist positive real constants $c_1,c_2$ independent of $k$ and an integer $K\\ge 2$ such that, for every integer $k\\ge K$,\n$$\nf(k)<c_1(\\log k)^{c_2}.\n$$",
+          "title": "Erdős’s logarithmic-power conjecture for blocks with a large prime factor",
+          "value": "The conjecture bounds the shortest length that forces a large prime factor uniformly over all starting points beyond the cutoff."
+        },
+        "zh": {
+          "statement": "设 $f(k)$ 为下文定义的最短区间长度。埃尔德什猜想，存在与 $k$ 无关的正实数常数 $c_1,c_2$ 和整数 $K\\ge 2$，使得对每个整数 $k\\ge K$ 都有\n$$\nf(k)<c_1(\\log k)^{c_2}.\n$$",
+          "title": "埃尔德什关于保证出现大素因子的最短连续整数段的对数幂上界猜想",
+          "value": "这项猜想为保证出现大素因子所需的最短长度给出上界，且对超过阈值的所有起点统一成立。"
+        }
+      }
+    }
+  }
 }
